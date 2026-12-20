@@ -1,10 +1,10 @@
-# RecFlare Launcher
+# Ruytha Launcher
 
 A launcher for playing Rec Room on the **ruytha.dev** RecFlare server. It downloads the 2023, 2025 and 2026 builds from Steam with your own account, installs the RecFlare patch, keeps both up to date, and starts the game.
 
 ## Download
 
-**[Download RecFlare-Launcher-Setup.exe](https://github.com/Ruytha/recflare-launcher/releases/latest/download/RecFlare-Launcher-Setup.exe)**
+**[Download Ruytha-Launcher-Setup.exe](https://github.com/Ruytha/recflare-launcher/releases/latest/download/Ruytha-Launcher-Setup.exe)**
 
 Run it and the launcher installs and opens. It updates itself after that.
 
